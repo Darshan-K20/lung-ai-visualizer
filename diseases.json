@@ -1,0 +1,25 @@
+{
+"asthma":{
+"symptoms":"Wheezing, shortness of breath, chest tightness",
+"progression":"Airways become inflamed and narrow",
+"treatment":"Inhalers and anti-inflammatory medicines",
+"image":"asthma.png",
+"video":"asthma.mp4"
+},
+
+"pneumonia":{
+"symptoms":"Fever, cough with mucus, chest pain",
+"progression":"Air sacs fill with fluid causing infection",
+"treatment":"Antibiotics and rest",
+"image":"pneumonia.png",
+"video":"pneumonia.mp4"
+},
+
+"copd":{
+"symptoms":"Chronic cough and breathlessness",
+"progression":"Airflow becomes blocked due to lung damage",
+"treatment":"Inhalers and pulmonary therapy",
+"image":"copd.png",
+"video":"copd.mp4"
+}
+}
